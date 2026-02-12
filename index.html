@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>GreenStreet — Вебкам-студия в Казани</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GreenStreet — элегантная вебкам-студия в Казани с акцентом на карьеру, поддержку, безопасность и гарантированный доход. Анонимность, лучшие условия и индивидуальный подход.">
+
+    <!-- Иконки / PWA -->
+<link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="shortcut icon" href="favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+<link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#7ED957">
+
+    <!-- Шрифты и стили -->
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Скрипты -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header class="header">
+    <div class="container header__inner">
+        <a href="#hero" class="header__logo">
+            <div class="logo-mark">
+                <!-- Твой SVG-логотип -->
+                <img src="logo.jpg" alt="GreenStreet логотип">
+            </div>
+            <div class="header__name">
+                <span class="header__brand">GreenStreet</span>
+                <span class="header__tagline">Вебкам-студия в Казани</span>
+            </div>
+        </a>
+
+        <nav class="nav">
+            <ul class="nav__list">
+                <li><a href="#about" class="nav__link">О нас</a></li>
+                <li><a href="#benefits" class="nav__link">Почему мы</a></li>
+                <li><a href="#income" class="nav__link">Доход</a></li>
+                <li><a href="#team" class="nav__link">Команда</a></li>
+                <li><a href="#locations" class="nav__link">Локации</a></li>
+                <li><a href="#faq" class="nav__link">FAQ</a></li>
+                <li><a href="#contacts" class="nav__link nav__link--cta">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <a href="#contacts" class="btn btn--ghost header__cta">Написать нам</a>
+    </div>
+</header>
+
+<main>
+    <!-- HERO -->
+    <section class="section hero" id="hero">
+        <div class="container hero__grid">
+            <div class="hero__content reveal">
+                <div class="hero__pill">
+                    <span class="hero__pill-dot"></span>
+                    Студия в Казани, где вебкам — это карьера и искусство
+                </div>
+                <h1 class="hero__title">
+                    GreenStreet — студия, где
+                    <span class="hero__title-accent">безопасность и доход</span>
+                    идут вместе
+                </h1>
+                <p class="hero__subtitle">
+                    Анонимность, поддержка 24/7 и гарантированный доход.
+                    Мы создаём профессиональную среду, в которой вебкам становится осознанной и выгодной карьерой.
+                </p>
+                <div class="hero__actions">
+                    <a href="#contacts" class="btn btn--primary btn--lg">Написать нам</a>
+                    <a href="#benefits" class="btn btn--ghost btn--lg">Почему выбирают нас</a>
+                </div>
+                <div class="hero__meta">
+                    <div class="hero__meta-item">
+                        <span class="hero__meta-label">Опыт студии</span>
+                        <span class="hero__meta-value">3+ года</span>
+                    </div>
+                    <div class="hero__meta-item">
+                        <span class="hero__meta-label">Гарантированный доход</span>
+                        <span class="hero__meta-value">до 200 000 ₽+</span>
+                    </div>
+                    <div class="hero__meta-item">
+                        <span class="hero__meta-label">Моделей в штате</span>
+                        <span class="hero__meta-value">6–7</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero__card reveal hover-lift">
+                <div class="hero-card__badge">
+                    Премиальные условия без штрафов
+                </div>
+                <h2 class="hero-card__title">
+                    Гарантированный доход с первого месяца
+                </h2>
+                <div class="hero-card__rows">
+                    <div class="hero-card__row">
+                        <span>1 месяц</span>
+                        <strong>75&nbsp;000&nbsp;₽</strong>
+                    </div>
+                    <div class="hero-card__row">
+                        <span>2 месяц</span>
+                        <strong>120&nbsp;000&nbsp;₽</strong>
+                    </div>
+                    <div class="hero-card__row hero-card__row--highlight">
+                        <span>С 3 месяца</span>
+                        <strong>200&nbsp;000&nbsp;₽ и выше</strong>
+                    </div>
+                </div>
+                <p class="hero-card__note">
+                    Если система не выходит на эти цифры —
+                    мы доплачиваем разницу из своего бюджета.
+                </p>
+                <div class="hero-card__stats">
+                    <div class="hero-card__stat">
+                        <span>Сильные аккаунты</span>
+                        <strong>200&nbsp;000+ аудитория</strong>
+                    </div>
+                    <div class="hero-card__stat">
+                        <span>Результаты</span>
+                        <strong>Топ-100 Европы</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <div class="container about reveal">
+            <div class="section__header">
+                <p class="section__eyebrow">О нас</p>
+                <h2 class="section__title">Профессиональная студия с идеей и результатом</h2>
+                <p class="section__subtitle">
+                    Мы выстраиваем работу так, чтобы каждая модель чувствовала поддержку и могла расти в доходе без давления и токсичности.
+                </p>
+            </div>
+            <div class="about__grid">
+                <div class="about__text">
+                    <p>
+                        Мы — команда профессиональных моделей и операторов с более чем 3-летним опытом в вебкам-индустрии.
+                        Работаем в любых форматах шоу и доводим их до результата с гарантированно высоким заработком.
+                    </p>
+                    <p>
+                        Модели сами определяют свои моральные границы, а мы обеспечиваем оборудованием, обучением и полной поддержкой.
+                    </p>
+                    <p>
+                        Вебкам — это искусство. Каждое наше шоу — срежиссированное, продуманное и доведённое до идеала.
+                        Мы работаем не ради количества, а ради качества и финансового результата.
+                    </p>
+                </div>
+                <div class="about__highlights">
+                    <div class="pill-stat hover-lift">
+                        <span class="pill-stat__label">Фокус на качестве</span>
+                        <span class="pill-stat__value">Индивидуальные стратегии для каждой модели</span>
+                    </div>
+                    <div class="pill-stat hover-lift">
+                        <span class="pill-stat__label">Поддержка</span>
+                        <span class="pill-stat__value">Операторы и наставники всегда на связи</span>
+                    </div>
+                    <div class="pill-stat pill-stat--soft">
+                        <span class="pill-stat__label">Без стигмы</span>
+                        <span class="pill-stat__value">Уважение к вашим границам и решениям</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- CALCULATOR -->
+<section class="section section--muted" id="calculator">
+  <div class="container calc2 reveal">
+    <h2 class="calc2__title">Калькулятор заработка</h2>
+
+    <div class="calc2__panel card hover-lift">
+      <div class="calc2__cols">
+        <div class="calc2__col">
+          <div class="calc2__label">Количество смен в неделю</div>
+          <div class="segmented" data-seg="shifts">
+            <button class="segmented__btn is-active" type="button" data-value="5" aria-pressed="true">5</button>
+            <button class="segmented__btn" type="button" data-value="6" aria-pressed="false">6</button>
+            <button class="segmented__btn" type="button" data-value="7" aria-pressed="false">7</button>
+          </div>
+        </div>
+
+        <div class="calc2__col">
+          <div class="calc2__label">Укажи свой опыт</div>
+          <div class="segmented" data-seg="exp">
+            <button class="segmented__btn is-active" type="button" data-value="no" aria-pressed="true">Нет опыта</button>
+            <button class="segmented__btn" type="button" data-value="1-6" aria-pressed="false">1–6 мес.</button>
+            <button class="segmented__btn" type="button" data-value="6plus" aria-pressed="false">Более 6 мес.</button>
+          </div>
+        </div>
+
+        <div class="calc2__col">
+          <div class="calc2__label">Знание английского</div>
+          <div class="segmented" data-seg="en">
+            <button class="segmented__btn is-active" type="button" data-value="no" aria-pressed="true">Нет английского</button>
+            <button class="segmented__btn" type="button" data-value="conv" aria-pressed="false">Разговорный английский</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="calc2__result">
+      <div class="calc2__value" id="calc2Value">~90 000 ₽</div>
+      <div class="calc2__sub">Твой чистый доход в месяц</div>
+
+      <a class="btn btn--primary calc2__cta" href="https://t.me/Pavlukevirus" target="_blank" rel="noopener">
+    Начать зарабатывать <span aria-hidden="true">›</span>
+</a>
+
+    </div>
+  </div>
+</section>
+    <!-- BENEFITS -->
+    <section class="section section--muted" id="benefits">
+        <div class="container">
+            <div class="section__header reveal">
+                <p class="section__eyebrow">Почему выбирают именно нас</p>
+                <h2 class="section__title">Условия, с которыми комфортно начинать и расти</h2>
+                <p class="section__subtitle">
+                    Анонимность, прозрачные выплаты, отсутствие штрафов и внимательное отношение —
+                    всё это создаёт безопасную среду для стабильного заработка в Казани.
+                </p>
+            </div>
+            <div class="benefits__grid">
+                <!-- Анонимность -->
+                <article class="benefit-card hover-lift reveal">
+                    <div class="benefit-card__icon">
+                        <svg viewBox="0 0 40 40" aria-hidden="true">
+                            <circle cx="20" cy="20" r="19" fill="rgba(126,217,87,0.15)"/>
+                            <path d="M20 9C16.9624 9 14.5 11.4624 14.5 14.5V18C14.5 18.8284 15.1716 19.5 16 19.5H24C24.8284 19.5 25.5 18.8284 25.5 18V14.5C25.5 11.4624 23.0376 9 20 9Z" fill="#7ED957"/>
+                            <path d="M13 19.75C12.3096 19.75 11.75 20.3096 11.75 21V22.5C11.75 27.3325 15.6675 31.25 20.5 31.25C25.3325 31.25 29.25 27.3325 29.25 22.5V21C29.25 20.3096 28.6904 19.75 28 19.75H13Z" fill="#3D7E3A"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-card__title">Анонимность и конфиденциальность</h3>
+                    <p class="benefit-card__text">
+                        Мы обеспечиваем полную конфиденциальность.
+                        Помимо блокировки РФ и СНГ, мы скрываем вас в сервисах, которые могут раскрывать личность.
+                    </p>
+                    <p class="benefit-card__text benefit-card__text--accent">
+                        О сфере вашей работы не узнают ни знакомые, ни семья — без вашего желания.
+                    </p>
+                </article>
+
+                <!-- Лучшие условия -->
+                <article class="benefit-card hover-lift reveal">
+                    <div class="benefit-card__icon">
+                        <svg viewBox="0 0 40 40" aria-hidden="true">
+                            <circle cx="20" cy="20" r="19" fill="rgba(126,217,87,0.15)"/>
+                            <path d="M12 24.5C12 20.9101 14.9101 18 18.5 18H26C26.8284 18 27.5 18.6716 27.5 19.5V22.5C27.5 26.0899 24.5899 29 21 29H13.5C12.6716 29 12 28.3284 12 27.5V24.5Z" fill="#7ED957"/>
+                            <path d="M18 11C15.7909 11 14 12.7909 14 15C14 17.2091 15.7909 19 18 19C20.2091 19 22 17.2091 22 15C22 12.7909 20.2091 11 18 11Z" fill="#3D7E3A"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-card__title">Лучшие условия в Казани</h3>
+                    <ul class="benefit-card__list">
+                        <li>Ежедневные выплаты в начале работы</li>
+                        <li>Далее — еженедельные выплаты без задержек</li>
+                        <li>Полное отсутствие штрафов</li>
+                        <li>Одни из лучших процентов в городе</li>
+                    </ul>
+                </article>
+
+                <!-- Индивидуальный подход -->
+                <article class="benefit-card hover-lift reveal">
+                    <div class="benefit-card__icon">
+                        <svg viewBox="0 0 40 40" aria-hidden="true">
+                            <circle cx="20" cy="20" r="19" fill="rgba(126,217,87,0.15)"/>
+                            <path d="M16 12.5C14.067 12.5 12.5 14.067 12.5 16C12.5 17.933 14.067 19.5 16 19.5C17.933 19.5 19.5 17.933 19.5 16C19.5 14.067 17.933 12.5 16 12.5Z" fill="#7ED957"/>
+                            <path d="M24.5 14.5C23.3954 14.5 22.5 15.3954 22.5 16.5C22.5 17.6046 23.3954 18.5 24.5 18.5C25.6046 18.5 26.5 17.6046 26.5 16.5C26.5 15.3954 25.6046 14.5 24.5 14.5Z" fill="#7ED957"/>
+                            <path d="M11.5 23.5C11.5 21.8431 12.8431 20.5 14.5 20.5H17.5C19.1569 20.5 20.5 21.8431 20.5 23.5V24.2C20.5 25.7464 19.2464 27 17.7 27H14.3C12.7536 27 11.5 25.7464 11.5 24.2V23.5Z" fill="#3D7E3A"/>
+                            <path d="M21.5 22.4C21.5 21.6268 22.1268 21 22.9 21H25.1C25.8732 21 26.5 21.6268 26.5 22.4V23C26.5 24.3807 25.3807 25.5 24 25.5H23.6C22.4981 25.5 21.5 24.5019 21.5 23.4V22.4Z" fill="#3D7E3A"/>
+                        </svg>
+                    </div>
+                    <h3 class="benefit-card__title">Индивидуальный подход</h3>
+                    <p class="benefit-card__text">
+                        У нас всего 6–7 моделей в штате — поэтому мы уделяем внимание каждой.
+                        Без конвейерного подхода и выгорания.
+                    </p>
+                    <p class="benefit-card__text">
+                        Ваши предложения всегда учитываются, профессионал всегда на связи
+                        и помогает даже вне стримов.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+<section class="section section--muted" id="earn-more">
+    <div class="container earn reveal">
+        <div class="section__header">
+            <p class="section__eyebrow">Путь к высокому доходу</p>
+            <h2 class="section__title">Почему с нами модели зарабатывают больше</h2>
+            <p class="section__subtitle">
+                Мы не обещаем “золотые горы”. Мы создаём систему, которая стабильно приводит к росту:
+                сильные аккаунты, обучение, сценарии шоу и персональная работа оператора.
+            </p>
+        </div>
+
+        <div class="earn__grid">
+            <div class="earn-card hover-lift">
+                <h3 class="earn-card__title">Сильные профили</h3>
+                <p class="earn-card__text">
+                    Даём аккаунты с аудиторией — вы не начинаете с нуля и быстрее выходите в топы.
+                </p>
+            </div>
+
+            <div class="earn-card hover-lift">
+                <h3 class="earn-card__title">Индивидуальные сценарии шоу</h3>
+                <p class="earn-card__text">
+                    Продумываем образы, стиль общения, подачу и длительность — чтобы зрители возвращались.
+                </p>
+            </div>
+
+            <div class="earn-card hover-lift">
+                <h3 class="earn-card__title">Работа с постоянной аудиторией</h3>
+                <p class="earn-card__text">
+                    Операторы помогают строить лояльность зрителей — это главный фактор стабильного дохода.
+                </p>
+            </div>
+
+            <div class="earn-card hover-lift">
+                <h3 class="earn-card__title">Техническая оптимизация</h3>
+                <p class="earn-card__text">
+                    Свет, камера, ракурсы, позиции на сайтах — всё влияет на заработок, и мы настраиваем всё идеально.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- TEAM -->
+    <section class="section section--muted" id="team">
+        <div class="container team reveal">
+            <div class="section__header">
+                <p class="section__eyebrow">Команда</p>
+                <h2 class="section__title">Профессионалы, которые ведут вас к результату</h2>
+                <p class="section__subtitle">
+                    Операторы, наставники и технические специалисты работают вместе,
+                    чтобы вы могли сосредоточиться на шоу и своём комфорте.
+                </p>
+            </div>
+            <div class="team__grid">
+                <article class="team-card hover-lift">
+                    <h3 class="team-card__title">Модели</h3>
+                    <p class="team-card__text">
+                        Осознанные, внимательные к себе и зрителю люди.
+                        Мы не давим на границы — вы сами решаете, в каком формате работать.
+                    </p>
+                </article>
+                <article class="team-card hover-lift">
+                    <h3 class="team-card__title">Операторы и наставники</h3>
+                    <p class="team-card__text">
+                        Помогают на всех этапах: от настроек света и камеры до сценария шоу,
+                        позиции на сайте и работы с постоянной аудиторией.
+                    </p>
+                </article>
+                <article class="team-card hover-lift">
+                    <h3 class="team-card__title">Обучение и поддержка</h3>
+                    <p class="team-card__text">
+                        Опыт и английский не нужны — мы обучим всему необходимому.
+                        Есть сервис моментального перевода сообщений.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATIONS -->
+    <section class="section" id="locations">
+        <div class="container locations reveal">
+            <div class="section__header">
+                <p class="section__eyebrow">Локации</p>
+                <h2 class="section__title">Комфортные студии в центре Казани и работа из дома</h2>
+                <p class="section__subtitle">
+                    Мы создаём пространство, где хочется работать: спокойный интерьер, качественный свет и техника.
+                </p>
+            </div>
+            <div class="locations__grid">
+                <div class="card hover-lift">
+                    <h3 class="card__title">Две студии в центре Казани</h3>
+                    <p class="card__text">
+                        Удобное расположение, безопасный район, продуманные комнаты для стримов.
+                        Приватность, тишина и всё необходимое для работы.
+                    </p>
+                </div>
+                <div class="card hover-lift">
+                    <h3 class="card__title">Работа онлайн — оборудование на дом</h3>
+                    <p class="card__text">
+                        Возможна удалённая работа: мы предоставим оборудование на дом
+                        и поможем настроить всё под ваши условия.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--muted" id="faq">
+        <div class="container faq reveal">
+            <div class="section__header">
+                <p class="section__eyebrow">FAQ</p>
+                <h2 class="section__title">Частые вопросы</h2>
+                <p class="section__subtitle">
+                    Если у вас остались сомнения — напишите нам. Мы честно расскажем о плюсах и сложностях профессии.
+                </p>
+            </div>
+
+            <div class="faq__list">
+                <article class="faq-item hover-lift">
+                    <button class="faq-item__header" type="button">
+                        <span class="faq-item__question">Нужен ли опыт в вебкаме?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>
+                            Нет. Опыт не обязателен. Мы обучаем всему: от технической части до общения с аудиторией и
+                            построения образа. Начать можно “с нуля” и постепенно выходить на стабильный доход.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="faq-item hover-lift">
+                    <button class="faq-item__header" type="button">
+                        <span class="faq-item__question">Что с английским языком?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>
+                            Английский не обязателен. У нас есть сервис моментального перевода сообщений
+                            и подсказки по часто используемым фразам. Со временем многие модели подтягивают язык естественно.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="faq-item hover-lift">
+                    <button class="faq-item__header" type="button">
+                        <span class="faq-item__question">Как вы обеспечиваете анонимность?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>
+                            Мы блокируем РФ и СНГ, работаем с сервисами, которые скрывают личность,
+                            и обучаем, как не “светить” себя в сети. О вашей работе не узнают знакомые и семья,
+                            если вы сами не захотите.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="faq-item hover-lift">
+                    <button class="faq-item__header" type="button">
+                        <span class="faq-item__question">Есть ли штрафы и жёсткие графики?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>
+                            Нет штрафов и токсичного контроля. График обсуждается заранее и подстраивается под вашу жизнь.
+                            Главное — честность и готовность работать для достижения результатов.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="faq-item hover-lift">
+                    <button class="faq-item__header" type="button">
+                        <span class="faq-item__question">Если я не выйду на заявленный доход?</span>
+                        <span class="faq-item__icon">+</span>
+                    </button>
+                    <div class="faq-item__content">
+                        <p>
+                            Мы фиксируем гарантированный минимум: 75&nbsp;000 ₽ в первый месяц, 120&nbsp;000 ₽ во второй.
+                            Если система не выходит на эти цифры — студия доплачивает разницу из своего бюджета.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="section contacts" id="contacts">
+        <div class="container contacts__inner reveal">
+            <div class="contacts__text">
+                <p class="section__eyebrow">Контакты</p>
+                <h2 class="section__title">Готовы обсудить детали и ответить на вопросы</h2>
+                <p class="section__subtitle">
+                    Напишите нам, чтобы узнать больше о формате работы, условиях и графике.
+                    Без обязательств и давления — просто честный диалог.
+                </p>
+                <div class="contacts__cta">
+                    <!-- Заменить на реальный контакт -->
+                    <a href="https://t.me/Pavlukevirus" target="_blank" class="btn btn--primary btn--lg">
+                        Написать нам
+                    </a>
+                    <p class="contacts__note">
+                        Можно просто написать: “Хочу узнать подробнее” — мы зададим несколько вопросов и подберём удобный формат.
+                    </p>
+                </div>
+            </div>
+            <div class="contacts__card hover-lift">
+                <h3 class="contacts-card__title">Что написать первым делом?</h3>
+                <ul class="contacts-card__list">
+                    <li>Ваш возраст (18+)</li>
+                    <li>Удобный район в Казани или формат онлайн</li>
+                    <li>Есть ли у вас опыт (если нет — так и написать)</li>
+                </ul>
+                <p class="contacts-card__hint">
+                    Мы всегда отвечаем максимально бережно и конфиденциально.
+                </p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer__inner">
+        <span class="footer__brand">GreenStreet</span>
+        <span class="footer__copy">Вебкам-студия в Казани • Конфиденциальность и уважение к границам модели</span>
+    </div>
+</footer>
+
+</body>
+</html>
